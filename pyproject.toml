@@ -1,0 +1,17 @@
+[project]
+name = "comfyui-kandinsky-image-sr-2-0"
+description = "ComfyUI nodes for Kandinsky ImageSR 2.0: one-step x2/x4 image super-resolution with tiled processing."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = ["huggingface_hub"]
+
+[project.urls]
+Repository = "https://github.com/visualbruno/ComfyUI-Kandinsky-Image-SR-2-0"
+#  Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/visualbruno/ComfyUI-Kandinsky-Image-SR-2-0/wiki"
+"Bug Tracker" = "https://github.com/visualbruno/ComfyUI-Kandinsky-Image-SR-2-0/issues"
+
+[tool.comfy]
+PublisherId = "visualbruno"
+DisplayName = "ComfyUI-Kandinsky-Image-SR-2-0"
+Icon = ""
